@@ -1,10 +1,10 @@
-# Prework - *Name of App Here*
+# Prework - *EventFlow
 
-Submitted by: **Your Name Here**
+Submitted by: **Aiym AIbekova
 
-**Name of your app** is an app that... [TODO] 
+**Name of your app** is an app that..plans events. [TODO] 
 
-Time spent: **X** hours spent in total
+Time spent: **2** hours spent in total
 
 ## Required Features
 
@@ -20,6 +20,7 @@ Here is a reminder on how to embed Loom videos on GitHub. Feel free to remove th
 [Guide]](https://www.youtube.com/watch?v=GA92eKlYio4) .
 
 ## App Brainstorming (Step 4)
+EventFlow would be an event planning and management app that simplifies the process of organizing and attending gatherings. It would go beyond simple invitations by providing a collaborative space for all aspects of an event.
 
 ## Notes
 
